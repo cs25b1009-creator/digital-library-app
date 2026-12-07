@@ -1,0 +1,4 @@
+# The Digital Library app itself runs on Node.js (see package.json) and needs NO Python packages.
+# This file only exists so you can keep Node.js inside a Python virtual environment.
+# nodeenv installs a private copy of Node.js into the active venv (no system-wide install).
+nodeenv>=1.9

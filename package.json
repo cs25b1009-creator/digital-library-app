@@ -1,0 +1,12 @@
+{
+  "name": "digital-library",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/unit.test.js tests/integration.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
